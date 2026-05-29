@@ -1,0 +1,290 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  height:100%;
+  overflow:auto;
+  background:#020617;
+  font-family:Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+.app{
+
+  width:100vw;
+  height:100vh;
+
+  display:grid;
+
+  grid-template-columns:
+    260px
+    1fr
+    260px;
+
+  overflow:auto;
+}
+
+/* PANELS */
+
+.leftPanel,
+.rightPanel{
+
+  background:#020617;
+
+  overflow-y:auto;
+
+  padding:16px;
+
+  border-right:
+    1px solid #00d9ff44;
+}
+
+.rightPanel{
+  border-right:none;
+
+  border-left:
+    1px solid #00d9ff44;
+}
+
+/* CENTER */
+
+.centerPanel{
+
+  display:flex;
+
+  flex-direction:column;
+
+  min-width:900px;
+}
+
+/* TITLES */
+
+.leftPanel h1,
+.rightPanel h1{
+
+  color:#00d9ff;
+
+  text-align:center;
+
+  margin-bottom:20px;
+
+  font-size:24px;
+}
+
+.topBar{
+
+  height:70px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  padding:0 24px;
+
+  border-bottom:
+    1px solid #00d9ff44;
+}
+
+.topBar h1{
+
+  color:#00d9ff;
+
+  font-size:32px;
+}
+
+/* VIEWER */
+
+.viewer{
+
+  position:relative;
+
+  height:420px;
+
+  min-height:420px;
+
+  border-bottom:
+    1px solid #00d9ff44;
+
+  background:#000814;
+}
+
+/* TIMELINE */
+
+.timeline{
+
+  position:absolute;
+
+  left:50%;
+
+  bottom:18px;
+
+  transform:translateX(-50%);
+
+  width:45%;
+
+  background:rgba(0,0,0,0.8);
+
+  border:
+    1px solid #00d9ff88;
+
+  border-radius:12px;
+
+  padding:10px;
+}
+
+.timeline input{
+  width:100%;
+}
+
+/* CARDS */
+
+.panelCard,
+.telemetryCard,
+.chartCard{
+
+  background:#07122a;
+
+  border:
+    1px solid #00d9ff55;
+
+  border-radius:14px;
+
+  padding:16px;
+
+  margin-bottom:16px;
+}
+
+/* TITLES */
+
+.panelCard h2,
+.telemetryCard h2,
+.chartCard h2{
+
+  color:#00d9ff;
+
+  text-align:center;
+
+  margin-bottom:14px;
+
+  font-size:22px;
+}
+
+/* BUTTONS */
+
+.buttonRow{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+
+  justify-content:center;
+}
+
+button{
+
+  background:transparent;
+
+  color:#00d9ff;
+
+  border:
+    1px solid #00d9ff;
+
+  padding:10px 16px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  transition:0.2s;
+}
+
+button:hover{
+
+  background:#00d9ff;
+
+  color:black;
+}
+
+/* FILE */
+
+.fileName{
+
+  margin-top:10px;
+
+  color:#00d9ff;
+
+  text-align:center;
+
+  word-break:break-all;
+
+  font-size:12px;
+}
+
+/* CHARTS */
+
+.chartsGrid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(3,1fr);
+
+  gap:14px;
+
+  padding:14px;
+
+  min-height:300px;
+}
+
+.chartCard{
+
+  height:280px;
+}
+
+/* TELEMETRY */
+
+.telemetryRow{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  margin-bottom:12px;
+}
+
+.telemetryRow span:last-child{
+  color:#00d9ff;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+  width:8px;
+  height:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#00d9ff88;
+  border-radius:20px;
+}
+
+.rightPanel {
+  overflow-y: auto;
+  max-height: 100vh;
+}
+
+.telemetryCard {
+  margin-bottom: 12px;
+}
